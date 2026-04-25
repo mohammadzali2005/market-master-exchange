@@ -8,6 +8,7 @@
     <link rel="stylesheet" href="./css/dashboard-styles.css">   <!--connecting to its css file -->
 </head>
 <body>
+    <!-- sidebar -->
     <div class="sidebar">
         <div class="logo-container">
             <img src="./assets/logo-removebg-preview.png" alt="logo" class="logo">
@@ -27,23 +28,47 @@
         </div>
     </div>
 
-    <header>
-        <div class="header-searchbar">
-            <span class="searchbar-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
-            <input type="search" placeholder="Search Markets" class="searchbar">
+    <!-- container -->
+    <div class="container">
+        <!-- header -->
+        <header>
+            <div class="header-searchbar">
+                <span class="searchbar-icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="search" placeholder="Search Markets" class="searchbar">
+            </div>
+            <div class="header-menu">
+                <ul>
+                    <li class="header-menu-item"><a href="#" class="header-menu-link">Dashboard</a></li>
+                    <li class="header-menu-item"><a href="#" class="header-menu-link">Trade</a></li>
+                    <li class="header-menu-item"><a href="#" class="header-menu-link">Wallet</a></li>
+                    <li class="header-menu-item"><a href="#" class="header-menu-link">Market</a></li>
+                </ul>
+            </div>
+            <div class="header-icons">
+                <i class="fa-solid fa-bell"></i>
+                <i class="fa-solid fa-circle-user"></i>
+            </div>
+        </header>
+
+        <!-- coin infos -->
+        <div class="coin-infos">
+            <div class="coin-price">
+                <p class="coin-price-title">BTC / USDT</p>
+                <h3 class="coin-price-subtitle">71,281.24 <span>+2.41%</span></h3>
+            </div>
+            <div class="coin-high">
+                <p class="coin-high-title">24H HIGH</p>
+                <h3 class="coin-high-subtitle">72,367.21</h3>
+            </div>
+            <div class="coin-low">
+                <p class="coin-low-title">24H LOW</p>
+                <h3 class="coin-low-subtitle">62,367.21</h3>
+            </div>
+            <div class="coin-volume">
+                <p class="coin-volume-title">24H VOLUME</p>
+                <h3 class="coin-volume-subtitle">1.24B USDT</h3>
+            </div>
         </div>
-        <div class="header-menu">
-            <ul>
-                <li class="header-menu-item"><a href="#" class="header-menu-link">Dashboard</a></li>
-                <li class="header-menu-item"><a href="#" class="header-menu-link">Trade</a></li>
-                <li class="header-menu-item"><a href="#" class="header-menu-link">Wallet</a></li>
-                <li class="header-menu-item"><a href="#" class="header-menu-link">Market</a></li>
-            </ul>
-        </div>
-        <div class="header-icons">
-            <i class="fa-solid fa-bell"></i>
-            <i class="fa-solid fa-circle-user"></i>
-        </div>
-    </header>
+    </div>
 </body>
 </html>
