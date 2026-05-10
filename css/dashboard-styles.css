@@ -5,6 +5,7 @@
     --black: #121212;
     --lightgray: #5A5958;
     --blue: #8EFFFF;
+    --red: #EC754A;
 }
 
 *{
@@ -15,15 +16,16 @@
 }
 
 body{
-    width: 100vw;
+    width: 100%;
     height: auto;
+    background-color: var(--black);
     display: flex;
 }
 
 /* sidebar */
 .sidebar{
     width: 350px;
-    height: 100vh;
+    min-height: 100vh;
     background-color: var(--black);
     box-shadow: 2px 0 5px var(--gray);
     padding: 10px 20px;
@@ -119,6 +121,10 @@ body{
     width: calc(100% - 350px);
     height: auto;
     background-color: var(--black);
+    border: 1px solid red;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
 }
 
 /* header */
@@ -193,7 +199,6 @@ header{
 
 .header-menu-link{
     font-size: 18px;
-    font-weight: bold;
     color: var(--white);
     text-decoration: none;
     position: relative;
@@ -246,7 +251,7 @@ header{
 .coin-infos{
     width: 100%;
     height: 140px;
-    margin-top: 15px;
+    margin: 15px 0;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -254,7 +259,7 @@ header{
 }
 
 .coin-price, .coin-high, .coin-low, .coin-volume{
-    width: 20%;
+    width: 23.5%;
     height: 85%;
     background-color: var(--gray);
     border-radius: 5px;
@@ -262,7 +267,7 @@ header{
     flex-direction: column;
     align-items: flex-start;
     justify-content: center;
-    padding: 10px 50px;
+    padding: 10px 20px;
     gap: 8px;
 }
 
@@ -272,9 +277,8 @@ header{
 }
 
 .coin-price-subtitle, .coin-high-subtitle, .coin-low-subtitle{
-    font-size: 32px;
+    font-size: 28px;
     color: var(--white);
-    font-weight: bold;
 }
 
 .coin-volume-subtitle{
@@ -292,11 +296,12 @@ header{
 
 /* chart */
 .chart-container{
-    width: calc(75% - 100px);
+    width: calc(75% - 80px);
     height: 55%;
     border-radius: 5px;
     background-color: var(--gray);
-    margin: 15px 50px;
+    margin: 0 40px 25px 40px;
+    box-shadow: 0 0 5px var(--gray);
 }
 
 .chart-header{
@@ -402,4 +407,200 @@ header{
     height: 100%;
     border-radius: 5px;
     box-shadow: 0 0 100px var(--gray);
+}
+
+/* order book */
+.orderbook-container{
+    width: calc(25% - 50px);
+    height: 55%;
+    border-radius: 5px;
+    position: relative;
+    box-shadow: 0 0 5px var(--gray);
+}
+
+.orderbook-title-container{
+    height: 15%;
+    width: 100%;
+    border-bottom: 1px solid var(--lightgray);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 20px;
+    background-color: var(--gray);
+    border-radius: 5px;
+}
+
+.orderbook-title{
+    font-size: 20px;
+    color: var(--lightgray);
+}
+
+.orderbook-sell{
+    width: 100%;
+    height: 25%;
+}
+
+.orderbook-sell table{
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+}
+
+.order-sell-subtitle th{
+    color: var(--lightgray);
+}
+
+.order-sell{
+    text-align: center;
+    color: var(--red);
+}
+
+.order-sell td:last-child{
+    color: var(--white);
+}
+
+.orderbook-price-container{
+    width: 100%;
+    height: 12%;
+    background-color: var(--lightgray);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 45px;
+}
+
+.orderbook-price{
+    color: var(--white);
+    font-size: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+}
+
+.orderbook-price span{
+    font-size: 18px;
+    color: var(--green);
+}
+
+.orderbook-buy{
+    width: 100%;
+    height: 25%;
+}
+
+.orderbook-buy table{
+    width: 100%;
+    height: 100%;
+    border-collapse: collapse;
+}
+
+.order-buy{
+    text-align: center;
+    color: var(--green);
+}
+
+.order-buy td{
+    width: 40%;
+}
+
+.order-buy td:last-child{
+    color: var(--white);
+}
+
+.orderbook-btns-container{
+    width: 100%;
+    height: 15%;
+    background-color: var(--gray);
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid var(--lightgray);
+}
+
+.orderbook-btns-container button:hover{
+    opacity: .8;
+    cursor: pointer;
+}
+
+.orderbook-buy-btn{
+    background-color: var(--green);
+    color: var(--black);
+    font-size: 18px;
+    padding: 15px 30px;
+    border-radius: 5px;
+    border: none;
+}
+
+.orderbook-sell-btn{
+    background-color: var(--red);
+    color: var(--black);
+    font-size: 18px;
+    padding: 15px 30px;
+    border-radius: 5px;
+    border: none;
+}
+
+/* transactions */
+.transactions-container{
+    width: 100%;
+    height: calc(45% - 100px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.transactions-box{
+    width: 95%;
+    height: 95%;
+    border: 1px solid blue;
+    border-radius: 5px;
+    box-shadow: 0 0 5px var(--gray);
+}
+
+.transactions-header{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    background-color: var(--gray);
+}
+
+.transactions-title{
+    color: var(--lightgray);
+}
+
+.transactions-btns{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+}
+
+.transactions-btns button{
+    cursor: pointer;
+}
+
+.transactions-btn-1{
+    background-color: transparent;
+    border: none;
+    font-size: 18px;
+    color: var(--green);
+}
+
+.transactions-btn-2{
+    background-color: transparent;
+    border: none;
+    font-size: 18px;
+    color: var(--white);
+    transition: color .3s;
+}
+
+.transactions-btn-2:hover{
+    color: var(--green);
 }
